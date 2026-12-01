@@ -1,0 +1,97 @@
+# ==========================================
+# Python & uv Environments
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.python-version.bak
+
+# Note: Keep uv.lock tracked! Do NOT ignore uv.lock.
+
+# ==========================================
+# Secrets & Local Configuration
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==========================================
+# Machine Learning Models, Weights & Datasets
+# ==========================================
+# Model checkpoints & weights
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+*.joblib
+
+# Local Hugging Face / Whisper / Torch caches
+.cache/
+huggingface/
+whisper_models/
+models/
+checkpoints/
+weights/
+
+# Training logs & experiment trackers
+runs/
+logs/
+wandb/
+mlruns/
+lightning_logs/
+
+# ==========================================
+# Short-Form Video, Audio & Data Artifacts
+# ==========================================
+data/
+datasets/
+raw_videos/
+processed_videos/
+temp_media/
+outputs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.srt
+*.vtt
+
+# ==========================================
+# Jupyter Notebooks & Testing
+# ==========================================
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# ==========================================
+# IDEs & OS Junk
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
