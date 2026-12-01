@@ -1,0 +1,44 @@
+[project]
+name = "model-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Amogh-007-Rin", email = "amoghdath233@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+]
+
+[project.scripts]
+model-server = "model_server:main"
+
+[project.optional-dependencies]
+backend = [
+    "fastapi>=0.165.0",
+    "uvicorn[standard]>=0.55.0",
+]
+ml = [
+    "faster-whisper>=1.2.1",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pandas>=3.1.2",
+    "torch>=2.15.0",
+    "torchaudio>=2.11.1",
+    "transformers>=5.24.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
