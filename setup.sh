@@ -1,3 +1,5 @@
+# SHELL SCRIPT TO QUICK PROJECT SETUP AND DEPENDENCY INSTALLATION
+
 #!/usr/bin/env bash
 set -euo pipefail
 
